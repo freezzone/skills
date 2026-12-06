@@ -96,7 +96,7 @@ If you work from a clone, you can zip the folder yourself: the zip must contain 
 
 ## Updating
 
-Claude Code does not update plugins from this marketplace on its own. To get new versions automatically, run `/plugin`, go to the Marketplaces tab, select `freezzone` and turn on auto-update. To update by hand instead, refresh the marketplace:
+In Claude Code, refresh the marketplace:
 
 ```
 /plugin marketplace update freezzone
