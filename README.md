@@ -90,9 +90,9 @@ In Claude Code, a skill installed this way is called `/iterate-one-by-one`, with
 
 ## Claude.ai and the Claude desktop app
 
-Download `iterate-one-by-one.zip` from the [latest release](https://github.com/freezzone/skills/releases/latest) and upload it in the Skills section of Claude's settings. In a chat, ask Claude to use the `iterate-one-by-one` skill.
+Download `freezzone-skills.zip` from the [latest release](https://github.com/freezzone/skills/releases/latest) and upload it as a plugin in Claude's settings. In a chat, ask Claude to use the `iterate-one-by-one` skill.
 
-If you work from a clone, you can zip the folder yourself: the zip must contain the folder `iterate-one-by-one` itself, with `SKILL.md` inside it.
+A plugin uploaded this way does not update itself. To get a new version, download the zip from the latest release and upload it again.
 
 ## Updating
 
