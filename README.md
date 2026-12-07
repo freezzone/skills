@@ -38,7 +38,7 @@ Options:
 Recommendation: 1, "affected" is the correct verb and keeps the sentence as it is.
 ```
 
-You answer `1`, or "2 but say 'touched'", or ask a question about the item. You can also go back to an earlier item, or give an instruction for many items at once, such as "accept all remaining typos". If your agent can show clickable choices, it offers the options as buttons too.
+You answer `1`, or "2 but say 'touched'", or ask a question about the item. You can also go back to an earlier item, or give an instruction for many items at once, such as "accept all remaining typos". If your agent can show clickable choices together with each option's change, it offers the options as buttons too.
 
 ## Install in Claude Code
 
