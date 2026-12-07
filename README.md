@@ -78,6 +78,8 @@ It asks which agents to install for and whether to install for the current proje
 
 Then ask your agent to use `iterate-one-by-one`, or call it the way your agent calls skills by name.
 
+In Codex, Cursor and GitHub Copilot the skill also starts only when you call it, in Codex with `$iterate-one-by-one`.
+
 ## Install by hand
 
 Copy the folder `skills/iterate-one-by-one/` into your agent's skills folder:

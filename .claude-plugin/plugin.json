@@ -1,6 +1,6 @@
 {
   "name": "freezzone-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Agent skills by freezzone. Includes iterate-one-by-one: decide a list of review findings, PR comments or feedback one item at a time.",
   "author": {
     "name": "Tomáš Režnar"
