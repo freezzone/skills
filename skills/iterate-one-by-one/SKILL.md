@@ -55,15 +55,9 @@ Every item is shown in this shape, every time, including when it is shown again:
 
 ### Letting the user pick
 
-Always show the full card as text first. Then:
+The user picks by replying with an option number or in their own words. Offer the options only as the numbered list in your message, also when you show them again or with a revised proposal.
 
-- If your client has a tool that asks the user a question with clickable choices, use it with the card's options, the recommended one first. While the dialog is open the user may see only the dialog and not the card above it, so the dialog has to carry what is needed to decide:
-  - The question names the item and stands on its own: `Item 3/12: wrong verb in docs/migration.md:14. Which change?`
-  - Each option carries its concrete change. If the tool can show content per option (a preview shown when the option is focused), put the option's diff there, or for a PR comment the reply exactly as it would be posted.
-  - Keep the labels short and leave room for a free-text answer if the tool allows it.
-- If the dialog can't show each option's change, don't use it. Then, and when your client has no such tool, end the message with the numbered options, and the user replies with a number or in their own words.
-
-This holds every time you offer an item's options, also for a revised proposal on the same item ("accept, but keep the comma"): the revised diff is visible in the dialog, or there is no dialog.
+Don't use a tool that asks the question in a dialog with clickable choices, even if your client has one. While the dialog is open the user may see only the dialog and not the card, and the card is what they decide on.
 
 ## 4. Reading the user's reply
 
