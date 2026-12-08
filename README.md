@@ -1,6 +1,6 @@
 # freezzone skills
 
-Agent skills I wrote for my own work, shared as a Claude Code plugin and in the open [Agent Skills](https://agentskills.io) format, so they also work in Codex, Cursor, GitHub Copilot, Gemini CLI and other agents that read `SKILL.md` files.
+Agent skills I wrote for my own work, shared as a Claude Code plugin and in the open [Agent Skills](https://agentskills.io) format, so they also work in Codex, Cursor, GitHub Copilot, Antigravity CLI and other agents that read `SKILL.md` files.
 
 There is one skill so far: `iterate-one-by-one`.
 
@@ -42,15 +42,23 @@ You answer `1`, or "2 but say 'touched'", or ask a question about the item. You 
 
 ## Install in Claude Code
 
-Add this repository as a plugin marketplace, then install the plugin:
+Add this repository as a plugin marketplace and install the plugin in one command. In a Claude Code session (v2.1.275 or later):
 
 ```
-/plugin marketplace add freezzone/skills
+/plugin install freezzone-skills --marketplace freezzone/skills
 ```
 
+Claude Code asks you to confirm the marketplace, then opens the plugin's details, where you choose the install scope.
+
+From your shell (v2.1.292 or later), without starting a session:
+
+```bash
+claude plugin install freezzone-skills --marketplace freezzone/skills
 ```
-/plugin install freezzone-skills@freezzone
-```
+
+This installs the plugin for your user, in every project.
+
+On older versions, run `/plugin marketplace add freezzone/skills` first, then `/plugin install freezzone-skills@freezzone`.
 
 Start the skill with:
 
@@ -64,7 +72,7 @@ The skill only starts when you call it. The agent does not start it on its own.
 
 ## Install in other agents
 
-The [`skills`](https://www.npmjs.com/package/skills) command line tool installs skills from a GitHub repository into the skills folders of the agents it finds on your machine:
+The [`skills`](https://www.npmjs.com/package/skills) command-line tool installs skills from a GitHub repository into the skills folders of the agents it finds on your machine:
 
 ```bash
 npx skills add freezzone/skills
@@ -76,9 +84,7 @@ It asks which agents to install for and whether to install for the current proje
 - `-a <agent>` installs for the agents you name. Run `npx skills --help` for the full list of options.
 - `-l` lists the skills in this repository without installing anything.
 
-Then ask your agent to use `iterate-one-by-one`, or call it the way your agent calls skills by name.
-
-In Codex, Cursor and GitHub Copilot the skill also starts only when you call it, in Codex with `$iterate-one-by-one`.
+Then start the skill with `/iterate-one-by-one` in Claude Code, Cursor and GitHub Copilot, or with `$iterate-one-by-one` in Codex. In these agents it starts only when you call it. In other agents, call it the way your agent calls skills by name.
 
 ## Install by hand
 
@@ -92,9 +98,9 @@ In Claude Code, a skill installed this way is called `/iterate-one-by-one`, with
 
 ## Claude.ai and the Claude desktop app
 
-Download `freezzone-skills.zip` from the [latest release](https://github.com/freezzone/skills/releases/latest) and upload it as a plugin in Claude's settings. In a chat, ask Claude to use the `iterate-one-by-one` skill.
+Open **Customize > Plugins**, choose **Add > Add marketplace** and enter `freezzone/skills`, then add the `freezzone-skills` plugin. A plugin from a marketplace gets new versions on its own. In a chat, ask Claude to use the `iterate-one-by-one` skill.
 
-A plugin uploaded this way does not update itself. To get a new version, download the zip from the latest release and upload it again.
+You can also download `freezzone-skills.zip` from the [latest release](https://github.com/freezzone/skills/releases/latest) and add it with **Add > Upload plugin**. A plugin uploaded this way does not update itself. To get a new version, download the zip from the latest release and upload it again.
 
 ## Updating
 
