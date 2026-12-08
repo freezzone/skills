@@ -91,14 +91,14 @@ Then start the skill with `/iterate-one-by-one` in Claude Code, Cursor and GitHu
 Copy the folder `skills/iterate-one-by-one/` into your agent's skills folder:
 
 - Claude Code: `~/.claude/skills/`, or `.claude/skills/` in a project
-- Codex: `~/.codex/skills/`
+- Codex: `~/.agents/skills/`, or `.agents/skills/` in a project
 - Other agents: see their documentation for where skills go
 
 In Claude Code, a skill installed this way is called `/iterate-one-by-one`, without the plugin prefix.
 
 ## Claude.ai and the Claude desktop app
 
-Open **Customize > Plugins**, choose **Add > Add marketplace** and enter `freezzone/skills`, then add the `freezzone-skills` plugin. A plugin from a marketplace gets new versions on its own. In a chat, ask Claude to use the `iterate-one-by-one` skill.
+Open **Customize > Plugins**, choose **Add > Add marketplace** and enter `freezzone/skills`, then add the `freezzone-skills` plugin. A plugin from a marketplace gets new versions on its own. To start the skill in a chat, type `/` in the message box and select `iterate-one-by-one`. Typing `freezzone-skills` narrows the list.
 
 You can also download `freezzone-skills.zip` from the [latest release](https://github.com/freezzone/skills/releases/latest) and add it with **Add > Upload plugin**. A plugin uploaded this way does not update itself. To get a new version, download the zip from the latest release and upload it again.
 
